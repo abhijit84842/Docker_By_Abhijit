@@ -1,5 +1,6 @@
 import React from "react";
 import AddFacultyDetails from "../clientComponet/AddFacultyDetails";
+import ShowFacultyDetails from "../clientComponet/ShowFacultyDetails";
 
 const Faculty = () => {
   return (
@@ -8,7 +9,8 @@ const Faculty = () => {
         Faculty Details
       </h1>
       <div>
-        <AddFacultyDetails/>
+        <AddFacultyDetails />
+        <ShowFacultyDetails />
       </div>
     </div>
   );
